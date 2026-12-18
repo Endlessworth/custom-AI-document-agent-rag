@@ -142,3 +142,23 @@ The test suite covers the application's main modules, including loading, chunkin
 ## Future work
 
 Potential future improvements may include broader evaluation with real user workflows, improved handling of scanned documents, and deployment options. These are not required for the current prototype.
+
+## Agensi-Compatible Document Search Skill
+
+This repository also includes a standalone document-search skill published on Agensi.
+
+**[View the skill on Agensi](https://agensi.io/skills/search-pdfs-excel-powerpoint-with-ai)**
+
+The skill allows compatible AI agents to search local PDF, Excel and PowerPoint documents and retrieve relevant information with source references.
+
+Unlike the original Gradio application, this version does not use Gemini to generate answers. It retrieves document evidence and returns structured JSON for the connected AI agent to use.
+
+### Supported formats
+
+- PDF: `.pdf`
+- Excel: `.xlsx`, `.xlsm`, `.xltx`, `.xltm`
+- PowerPoint: `.pptx`, `.pptm`, `.potx`
+
+The skill's files are in the `agensi-rag-skill/` folder. Its `SKILL.md` contains installation and usage instructions.
+
+Scanned PDFs are not processed with OCR. Python 3.12 is the tested version.

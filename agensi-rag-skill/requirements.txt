@@ -1,0 +1,19 @@
+# Agensi RAG skill runtime dependencies (used by scripts/extract_sections.py,
+# scripts/build_index.py and scripts/query_documents.py).
+# scripts/chunk_sections.py uses only the Python standard library.
+#
+# Tested with Python 3.12 (64-bit Windows) and:
+#   numpy 2.5.5, faiss-cpu 1.15.1, torch 2.15.0, transformers 5.27.1,
+#   pandas 3.1.2, openpyxl 3.1.5, pypdf 7.4.0, python-pptx 1.0.2
+
+# Embeddings + vector search (build_index.py, query_documents.py)
+numpy>=2.0,<3
+faiss-cpu==1.15.1
+torch>=2.2
+transformers>=4.40
+
+# Document extraction (extract_sections.py)
+pandas>=2.0
+openpyxl>=3.1
+pypdf>=4.0
+python-pptx>=1.0
